@@ -26,6 +26,14 @@ ERP App sederhana untuk kebutuhan bisnis, dibuat dengan React, Tailwind (shadcn)
 - **Login Page**:
   - Dummy login (email: admin@example.com, password: password)
 
+## Route
+
+- /login ( Login Page )
+- / ( Homepage )
+- /basic (Basic Tier)
+- /business (Business Tier)
+- /entrepreneur (Entrepreneur Tier)
+
 ## Instalasi
 
 1. Clone repo ini
